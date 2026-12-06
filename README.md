@@ -105,6 +105,8 @@ Screenshots:
 <img width="1885" height="741" alt="image" src="https://github.com/user-attachments/assets/168f9abc-d2b3-44a2-b668-1dfc37ced171" />
 <img width="1906" height="859" alt="image" src="https://github.com/user-attachments/assets/3bde0205-8e90-4f7c-8fc6-5d5b9786466c" />
 <img width="1896" height="801" alt="image" src="https://github.com/user-attachments/assets/385389e3-d82a-4a67-82f9-ac796f8d62ee" />
+<img width="862" height="153" alt="image" src="https://github.com/user-attachments/assets/bbdc18bd-c89d-422e-bde4-323bd9d79a2e" />
+
 
 
 
